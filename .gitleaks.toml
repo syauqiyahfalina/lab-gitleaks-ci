@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Pengecualian dokumentasi"
+paths = ['''^docs/''']
+
+[[rules]]
+id = "payment-internal-key"
+description = "API key gateway pembayaran internal"
+regex = '''pay_live_[A-Za-z0-9]{32}'''
+keywords = ["pay_live_"]
